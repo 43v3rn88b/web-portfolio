@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>My Portfolio</title>
+    <style>
+        .project-card { border: 1px solid #ddd; padding: 15px; margin: 10px; border-radius: 5px; }
+        .container { max-width: 800px; margin: 0 auto; font-family: sans-serif; }
+    </style>
+</head>
+<body>
+<div th:replace="~{fragments :: navbar}"></div>
+<div class="container">
+    <h1>My Projects</h1>
+    <a href="/">Back to Home</a>
+
+    <div class="project-list">
+        <div th:each="project : ${projects}" class="project-card">
+
+            <h2 th:text="${project.title}">Project Title</h2>
+            <p th:text="${project.description}">Description goes here...</p>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
