@@ -29,13 +29,22 @@ Unlike a static HTML site, this **Web Portfolio** is a dynamic Spring Boot appli
 
 ### 🚦 How to Run
 
-1.  Clone the repository: git clone \[your-repo-link\]
-    
-2.  Navigate to the directory: cd spring-mvc-portfolio
-    
-3.  Run the application: ./mvnw spring-boot:run
-    
-4.  Open your browser to: http://localhost:8080
+1.  Clone the repository: 
+    ```bash
+    git clone https://github.com/43v3rn88b/web-portfolio.git
+    ```
+2.  Navigate to the directory:
+    ```bash
+    cd web-portfolio
+    ```
+3.  Run the application:
+    ```bash
+    ./mvnw spring-boot:run
+    ```
+4.  Open your browser to:
+    ```bash
+    http://localhost:8080
+    ```
     
 
 ### 🛣️ Production Roadmap
